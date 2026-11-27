@@ -3704,5 +3704,179 @@
       "arrival": 102,
       "closed": 106
     }
+  ],
+  "audit_releases": [
+    {
+      "rma": "RMA-2001",
+      "shop": "川-西",
+      "score": 0.18,
+      "amount": 86000,
+      "arrival": 105
+    },
+    {
+      "rma": "RMA-2002",
+      "shop": "川-西",
+      "score": 0.22,
+      "amount": 72500,
+      "arrival": 106
+    },
+    {
+      "rma": "RMA-2003",
+      "shop": "京-东",
+      "score": 0.31,
+      "amount": 58400,
+      "arrival": 107
+    },
+    {
+      "rma": "RMA-2004",
+      "shop": "京-东",
+      "score": 0.12,
+      "amount": 47200,
+      "arrival": 108
+    },
+    {
+      "rma": "RMA-2005",
+      "shop": "浙-南",
+      "score": 0.27,
+      "amount": 39800,
+      "arrival": 109
+    },
+    {
+      "rma": "RMA-2006",
+      "shop": "浙-南",
+      "score": 0.44,
+      "amount": 31600,
+      "arrival": 110
+    },
+    {
+      "rma": "RMA-2007",
+      "shop": "粤-西",
+      "score": 0.16,
+      "amount": 24900,
+      "arrival": 111
+    },
+    {
+      "rma": "RMA-2008",
+      "shop": "粤-西",
+      "score": 0.38,
+      "amount": 18300,
+      "arrival": 112
+    },
+    {
+      "rma": "RMA-2009",
+      "shop": "川-西",
+      "score": 0.21,
+      "amount": 12600,
+      "arrival": 113
+    },
+    {
+      "rma": "RMA-2010",
+      "shop": "京-东",
+      "score": 0.09,
+      "amount": 8400,
+      "arrival": 114
+    },
+    {
+      "rma": "RMA-2011",
+      "shop": "浙-南",
+      "score": 0.33,
+      "amount": 5200,
+      "arrival": 115
+    },
+    {
+      "rma": "RMA-2012",
+      "shop": "粤-西",
+      "score": 0.14,
+      "amount": 2600,
+      "arrival": 116
+    },
+    {
+      "rma": "RMA-2013",
+      "shop": "川-西",
+      "score": 0.26,
+      "amount": 1200,
+      "arrival": 117
+    },
+    {
+      "rma": "RMA-2014",
+      "shop": "京-东",
+      "score": 0.07,
+      "amount": 600,
+      "arrival": 118
+    }
+  ],
+  "audit_closures": [
+    {
+      "rma": "RMA-2001",
+      "mismatch": false,
+      "closed": 121
+    },
+    {
+      "rma": "RMA-2002",
+      "mismatch": true,
+      "closed": 123
+    },
+    {
+      "rma": "RMA-2005",
+      "mismatch": false,
+      "closed": 125
+    },
+    {
+      "rma": "RMA-2009",
+      "mismatch": true,
+      "closed": 128
+    },
+    {
+      "rma": "RMA-2012",
+      "mismatch": false,
+      "closed": 130
+    }
+  ],
+  "audit_late_closures": [
+    {
+      "rma": "RMA-2003",
+      "mismatch": false,
+      "closed": 146
+    },
+    {
+      "rma": "RMA-2004",
+      "mismatch": true,
+      "closed": 149
+    },
+    {
+      "rma": "RMA-2006",
+      "mismatch": false,
+      "closed": 152
+    },
+    {
+      "rma": "RMA-2007",
+      "mismatch": false,
+      "closed": 155
+    },
+    {
+      "rma": "RMA-2008",
+      "mismatch": true,
+      "closed": 158
+    },
+    {
+      "rma": "RMA-2010",
+      "mismatch": false,
+      "closed": 161
+    },
+    {
+      "rma": "RMA-2011",
+      "mismatch": true,
+      "closed": 164
+    },
+    {
+      "rma": "RMA-2013",
+      "mismatch": false,
+      "closed": 167
+    },
+    {
+      "rma": "RMA-2014",
+      "mismatch": false,
+      "closed": 170
+    }
   ]
 }

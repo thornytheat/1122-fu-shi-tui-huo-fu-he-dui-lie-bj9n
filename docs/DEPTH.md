@@ -12,6 +12,7 @@
 | M4 | 验包评分 | RiskVector处理证据 | `src/returnscope/inspection_score/contracts.py` `src/returnscope/inspection_score/algorithm.py` `src/returnscope/inspection_score/service.py` `src/returnscope/inspection_score/rolling_validation.py` | `tests/test_inspection_score.py` `tests/test_rolling_validation.py` |
 | M5 | 复核配额 | ReviewCandidate处理证据 | `src/returnscope/desk_quota/contracts.py` `src/returnscope/desk_quota/algorithm.py` `src/returnscope/desk_quota/service.py` `src/returnscope/desk_quota/staffing_frontier.py` | `tests/test_desk_quota.py` `tests/test_staffing_frontier.py` |
 | M6 | 退货复盘 | RefundEvidence处理证据 | `src/returnscope/return_replay/contracts.py` `src/returnscope/return_replay/algorithm.py` `src/returnscope/return_replay/service.py` `src/returnscope/return_replay/store_risk_ledger.py` | `tests/test_return_replay.py` `tests/test_store_risk_ledger.py` |
+| M7 | 抽验派单 | SamplingRelease处理证据 | `src/returnscope/audit_sampling/contracts.py` `src/returnscope/audit_sampling/algorithm.py` `src/returnscope/audit_sampling/service.py` | `tests/test_audit_sampling.py` `tests/test_audit_pipeline.py` |
 
 ## 边界登记
 
@@ -28,3 +29,8 @@
 | TRAP-44 | 异常包裹超出历史特征轮廓时转验包 | `src/returnscope/inspection_score/algorithm.py` | `tests/test_inspection_score.py::test_unfamiliar_weight_profile_does_not_auto_release` |
 | TRAP-53 | 异常包裹与正常包裹拼批不影响正常样本概率 | `src/returnscope/inspection_score/algorithm.py` | `tests/test_inspection_score.py::test_batch_composition_cannot_change_score` |
 | TRAP-54 | 变更训练轮次使拟合指纹失效 | `src/returnscope/inspection_score/algorithm.py` | `tests/test_inspection_score.py::test_history_and_hyperparameters_change_version` |
+| TRAP-61 | 低额放行件权重保底，抽中机会不得为零 | `src/returnscope/audit_sampling/algorithm.py` | `tests/test_audit_sampling.py::test_low_amount_release_keeps_a_strictly_positive_chance` |
+| TRAP-62 | 同批失败重试沿用原名单和抽中机会（永久随机数） | `src/returnscope/audit_sampling/algorithm.py` | `tests/test_audit_sampling.py::test_retry_after_failure_reuses_original_roster_and_probabilities` |
+| TRAP-63 | 抽中错件按 1/抽中机会折算全班漏判金额 | `src/returnscope/audit_sampling/algorithm.py` | `tests/test_audit_sampling.py::test_sampled_mismatch_is_expanded_by_inclusion_probability` |
+| TRAP-64 | 未结案按好件/错件给上下界，横跨警戒线不得签结论 | `src/returnscope/audit_sampling/algorithm.py` | `tests/test_audit_sampling.py::test_open_shift_cannot_sign_when_bounds_straddle_the_alert_line` |
+| TRAP-65 | 晚到结案单调缩窄原区间，已签结论后仍可继续钉死 | `src/returnscope/audit_sampling/algorithm.py` | `tests/test_audit_sampling.py::test_narration_continues_after_a_conclusion_until_every_case_is_closed` |
